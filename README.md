@@ -74,34 +74,25 @@
 </table>
 
 ---
-
-## 💻 Technical Skills
-
-### Programming Languages
+## 💻 Tech Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=py,c,cpp,java,js,r&theme=dark" alt="Programming Languages"/>
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=py,c,cpp,java,js&theme=dark" height="35" alt="Languages"/>
+
+**AI / ML & Backend**
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,fastapi&theme=dark" height="35" alt="AI and Backend"/>
+
+**Tools & Technologies**
+
+<img src="https://skillicons.dev/icons?i=arduino,docker,nextjs,mysql,git,github&theme=dark" height="35" alt="Tools"/>
+
 </div>
 
-### AI & Machine Learning
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" alt="AI Technologies"/>
-</div>
-
-### Backend & Development
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=fastapi,nextjs,mysql,docker,git,github&theme=dark" alt="Development Tools"/>
-</div>
-
-### Embedded & Cloud
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=arduino,aws&theme=dark" alt="Embedded and Cloud"/>
-</div>
-
----
+--
 
 ## 🎯 Current Learning Goals
 
