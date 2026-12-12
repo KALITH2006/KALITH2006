@@ -80,7 +80,7 @@
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=py,c,cpp,java,js&theme=dark" height="35" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=py,c,cpp&theme=dark" height="35" alt="Languages"/>
 
 **AI / ML & Backend**
 
@@ -88,7 +88,7 @@
 
 **Tools & Technologies**
 
-<img src="https://skillicons.dev/icons?i=arduino,docker,nextjs,mysql,git,github&theme=dark" height="35" alt="Tools"/>
+<img src="https://skillicons.dev/icons?i=docker,nextjs,mysql,git,github&theme=dark" height="35" alt="Tools"/>
 
 </div>
 
