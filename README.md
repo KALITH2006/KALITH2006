@@ -117,10 +117,10 @@ flowchart LR
 <img src="https://skillicons.dev/icons?i=py,java,r,c,js,html,css&theme=dark" alt="languages"/>
 
 **Data Science & ML**<br/>
-<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,tensorflow,pytorch&theme=dark" alt="ds"/>
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch&theme=dark" alt="ds"/>
 
 **Cloud, Tools & Databases**<br/>
-<img src="https://skillicons.dev/icons?i=aws,docker,vercel,mysql,powerbi,git,github&theme=dark" alt="tools"/>
+<img src="https://skillicons.dev/icons?i=aws,docker,vercel,mysql,git,github&theme=dark" alt="tools"/>
 
 </div>
 
